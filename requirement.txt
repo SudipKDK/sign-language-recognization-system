@@ -1,0 +1,12 @@
+# Core
+numpy
+Pillow
+opencv-python
+
+# Machine Learning
+tensorflow
+keras
+
+# Spell Checking
+pyenchant
+cyhunspell
