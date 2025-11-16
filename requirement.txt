@@ -1,12 +1,7 @@
-# Core
-numpy
-Pillow
+numpy==1.23.5
+tensorflow==2.10.0
 opencv-python
-
-# Machine Learning
-tensorflow
-keras
-
-# Spell Checking
+opencv-contrib-python
+Pillow
+CyHunspell
 pyenchant
-cyhunspell
